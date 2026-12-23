@@ -1,7 +1,6 @@
 Mailx
 ======
 
-[![Go Report](https://goreportcard.com/badge/github.com/valord577/mailx)](https://goreportcard.com/report/github.com/valord577/mailx)
 [![Go Reference](https://pkg.go.dev/badge/github.com/valord577/mailx.svg)](https://pkg.go.dev/github.com/valord577/mailx)
 [![License](https://img.shields.io/github/license/valord577/mailx)](LICENSE)
 [![Codecov](https://codecov.io/gh/valord577/mailx/branch/main/graph/badge.svg?token=GXGTBNC94F)](https://codecov.io/gh/valord577/mailx)<br>
@@ -42,4 +41,6 @@ See the [CHANGES](CHANGE.md) for changes.
 License
 ------
 
-See the [LICENSE](LICENSE) for Rights and Limitations (MIT).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc).
+
+See [LICENSE](LICENSE) for the full terms and exclusions.
